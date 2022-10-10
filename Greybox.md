@@ -4,4 +4,4 @@
 
 ### See a video run-through here!
 https://youtu.be/e2h50v_ri7U
-![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/e2h50v_ri7U)
+![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=e2h50v_ri7U)](https://youtu.be/e2h50v_ri7U)
