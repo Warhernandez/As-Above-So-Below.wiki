@@ -1,4 +1,4 @@
-## Custom Greybox based on the 2D map along with some feedback regarding it.
+## Custom Greybox based on the 2D map and feedback regarding it.
 
 ![Greybox](https://user-images.githubusercontent.com/90418549/194945519-4a3acfa7-c7e2-48eb-9159-a0532ff21d7c.JPG)
 
