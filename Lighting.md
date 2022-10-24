@@ -1,5 +1,5 @@
 # Immersion and theme
-## Going into this, I knew that I wanted the lighing to be one of the biggest contributors to the spooky mansion setting, and as such I needed to strike a balance between light enough to play in while dark enough to retain the theme.
+## Going into this, I knew that I wanted the lighting to be one of the biggest contributors to the spooky mansion setting, and as such I needed to strike a balance between light enough to play in while dark enough to retain the theme.
 ![Lighting](https://user-images.githubusercontent.com/90418549/197598123-c2eeed3d-7f43-4df9-b20f-ad50fb953cfe.JPG)
 ### Added torches as well as light coming in from the stained glass windows and windows on the wall, still many obscured areas that I hope make for a fun and unique map!
 
